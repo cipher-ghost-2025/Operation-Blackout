@@ -1,0 +1,9 @@
+[2025-10-30 14:23:45] ACCESS: 192.168.1.105 - User: admin - Action: LOGIN_SUCCESS
+[2025-10-30 14:24:12] ACCESS: 192.168.1.105 - User: admin - Action: FILE_DOWNLOAD - File: classified_doc_A.pdf
+[2025-10-30 14:25:33] ACCESS: 192.168.1.105 - User: admin - Action: FILE_UPLOAD - File: mission_brief.enc
+[2025-10-30 14:30:01] ACCESS: 192.168.1.105 - User: admin - Action: LOGOUT
+[2025-10-30 16:45:22] ACCESS: 10.0.0.23 - User: ghost_operative - Action: LOGIN_FAILED
+[2025-10-30 16:45:45] ACCESS: 10.0.0.23 - User: ghost_operative - Action: LOGIN_FAILED
+[2025-10-30 16:46:12] ACCESS: 10.0.0.23 - User: ghost_operative - Action: LOGIN_SUCCESS
+[2025-10-30 16:47:33] ACCESS: 10.0.0.23 - User: ghost_operative - Action: FILE_DELETE - File: evidence.zip
+[2025-10-30 16:48:01] ACCESS: 10.0.0.23 - User: ghost_operative - Action: LOGOUT
